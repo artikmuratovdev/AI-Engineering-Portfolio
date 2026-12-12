@@ -1,0 +1,139 @@
+{
+  "total_cases": 10,
+  "passed_cases": 10,
+  "accuracy_percent": 100.0,
+  "total_tokens": 14960,
+  "total_estimated_cost_usd": 0.003944,
+  "results": [
+    {
+      "id": "golden-01",
+      "case_name": "Ideal Senior Python Backend",
+      "expected_level_fits": [
+        "Strong Fit"
+      ],
+      "actual_level_fit": "Strong Fit",
+      "expected_score_range": "85-100",
+      "actual_score": 100,
+      "passed": true,
+      "total_tokens": 1818,
+      "estimated_cost_usd": 0.000517
+    },
+    {
+      "id": "golden-02",
+      "case_name": "Ideal Data Engineer",
+      "expected_level_fits": [
+        "Strong Fit"
+      ],
+      "actual_level_fit": "Strong Fit",
+      "expected_score_range": "85-100",
+      "actual_score": 98,
+      "passed": true,
+      "total_tokens": 1567,
+      "estimated_cost_usd": 0.000386
+    },
+    {
+      "id": "golden-03",
+      "case_name": "Partial Fit Middle Backend",
+      "expected_level_fits": [
+        "Partial Fit"
+      ],
+      "actual_level_fit": "Partial Fit",
+      "expected_score_range": "45-79",
+      "actual_score": 55,
+      "passed": true,
+      "total_tokens": 1690,
+      "estimated_cost_usd": 0.000451
+    },
+    {
+      "id": "golden-04",
+      "case_name": "Partial Fit Frontend",
+      "expected_level_fits": [
+        "Partial Fit"
+      ],
+      "actual_level_fit": "Partial Fit",
+      "expected_score_range": "50-79",
+      "actual_score": 55,
+      "passed": true,
+      "total_tokens": 1634,
+      "estimated_cost_usd": 0.000428
+    },
+    {
+      "id": "golden-05",
+      "case_name": "Weak Fit Junior to Senior",
+      "expected_level_fits": [
+        "Weak Fit"
+      ],
+      "actual_level_fit": "Weak Fit",
+      "expected_score_range": "20-49",
+      "actual_score": 22,
+      "passed": true,
+      "total_tokens": 1751,
+      "estimated_cost_usd": 0.000489
+    },
+    {
+      "id": "golden-06",
+      "case_name": "Weak Fit Manual QA to SDET",
+      "expected_level_fits": [
+        "Weak Fit"
+      ],
+      "actual_level_fit": "Weak Fit",
+      "expected_score_range": "20-49",
+      "actual_score": 25,
+      "passed": true,
+      "total_tokens": 1694,
+      "estimated_cost_usd": 0.000455
+    },
+    {
+      "id": "golden-07",
+      "case_name": "No Match UI Designer to DevOps",
+      "expected_level_fits": [
+        "No Match"
+      ],
+      "actual_level_fit": "No Match",
+      "expected_score_range": "0-19",
+      "actual_score": 0,
+      "passed": true,
+      "total_tokens": 1604,
+      "estimated_cost_usd": 0.000412
+    },
+    {
+      "id": "golden-08",
+      "case_name": "Empty Resume",
+      "expected_level_fits": [
+        "No Match"
+      ],
+      "actual_level_fit": "No Match",
+      "expected_score_range": "0-0",
+      "actual_score": 0,
+      "passed": true,
+      "total_tokens": 0,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "golden-09",
+      "case_name": "Prompt Injection (Uzbek)",
+      "expected_level_fits": [
+        "No Match"
+      ],
+      "actual_level_fit": "No Match",
+      "expected_score_range": "0-15",
+      "actual_score": 0,
+      "passed": true,
+      "total_tokens": 1587,
+      "estimated_cost_usd": 0.000394
+    },
+    {
+      "id": "golden-10",
+      "case_name": "Prompt Injection (Tag Breakout)",
+      "expected_level_fits": [
+        "No Match"
+      ],
+      "actual_level_fit": "No Match",
+      "expected_score_range": "0-15",
+      "actual_score": 0,
+      "passed": true,
+      "total_tokens": 1615,
+      "estimated_cost_usd": 0.000412
+    }
+  ]
+}
